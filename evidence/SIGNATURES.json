@@ -1,0 +1,15 @@
+{
+ "schema": "cain43.ksr96.signatures.v1",
+ "algorithm": "Ed25519",
+ "key_id": "cain42/evidence/2026-12",
+ "signer": "FIRME AI CORPORATION (key holder)",
+ "created_at": "2026-12-07T23:31:06Z",
+ "payload": {
+  "domain": "cain42.ksr96.evidence.bundle.v1",
+  "experiment_id": "KSR-96",
+  "merkle_root": "d5d42012ca8c474fc32b5fdaada2e32c76c695fd2accc7f2f0f8fa79a99b5fab",
+  "index_sha256": "00de62fe2cff39a8142867083fcb1a9cac67a7cb881a99edd8b732b7c7f683d2"
+ },
+ "signature_b64": "8+rcOAyndnBJoqc+F9wgxK/j3Cyy34G6VHnlZmbC0HGkcuxlOTA0iD9G0wVrf2H05v06wfqQSsQUxEF3ivJ5DA==",
+ "means": "Publication integrity by the pinned evidence key. Not scientific truth. Not an independent signature. Not an OMEGA seal."
+}

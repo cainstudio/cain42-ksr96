@@ -1,0 +1,135 @@
+{
+  "schema": "cain43.ksr96.preregistration.v1",
+  "campaign_id": "KSR-96",
+  "project": "CAIN-43 VISION",
+  "title": "GAP-OP: diagnosis-conditioned primitive synthesis, governed inheritance, and a preregistered test of second-order compounding",
+  "created_utc": "2026-12-07T23:20:00Z",
+  "status": "FROZEN BEFORE EXECUTION",
+  "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+  "numbering_rationale": {
+    "observed_registry": [
+      "KSR-92 is the latest sealed scientific experiment (OMEGA-000002065).",
+      "KSR-93 is an infrastructure/third-party-audit mission and explicitly creates no scientific claim.",
+      "KSR-94 is claimed by the KSR-22B frozen second-order design (experiments/ksr22b).",
+      "KSR-95 was created live at 2026-12-07T23:12Z by a concurrent session (cain/ksr95)."
+    ],
+    "decision": "KSR-96 is the next canonically free scientific campaign position.",
+    "rule": "A campaign number is not reused if a directory, preregistration, report or live session claims it. This campaign does not touch cain/ksr95 or experiments/ksr22b."
+  },
+  "provenance": {
+    "builds_on": ["KSR-83", "KSR-92", "KSR-22", "KSR-22R", "KSR-22B"],
+    "new_engine": "experiments/ksr96/ksr96.py (self-contained; no import of any sealed engine)",
+    "independent_review": "NOT OBTAINED",
+    "external_replication": "NONE (0 attestations)",
+    "prior_negative_findings_acknowledged": [
+      "Second-order meta-improvement is not established (KSR-92 H8 p=0.071; KSR-22 H2 -0.0117).",
+      "Generational compounding is not established (KSR-83 late-minus-early -0.225; KSR-22 -0.1361).",
+      "Candidate-level validation does not predict future gain once difficulty is controlled (KSR-22R partial r=-0.0686).",
+      "Operator identity across independently drawn tasks is at chance (KSR-92)."
+    ]
+  },
+  "research_question": "Can a discovery engine diagnose its own capability gap, synthesise an operator that is behaviourally outside its frozen closure, prove an advantage at equal evaluation budget, inherit that operator into a second lineage, and then improve the mechanism that selects operators, without the improvement being explained by extra compute, memory or random search?",
+  "mechanism": {
+    "name": "GAP-OP",
+    "components": [
+      "residual_signature: finite-difference degree estimate + Mobius cross-ratio consistency + bijection/cycle-shape probe",
+      "gap_classification: signature -> ranked constructor families",
+      "operator_synthesis: exact modular fit of constructor parameters from training pairs",
+      "admission_gate: cross-fitted fit (half-train/half-train), two independent tasks per structural constructor, behavioural novelty against depth-2 closure",
+      "governed_inheritance: provenance-bound transfer; receiver re-validates on its own split before admission",
+      "counterfactual_meta_update: candidate ranking updates scored by paired held-out difference on the same tasks; install only if lower 95% CI > 0"
+    ],
+    "novelty_definition": "An invented operator is OPERATOR-NOVEL if its 64-point action vector is not equal to any frozen base primitive or any depth-2 composition of the frozen base, after re-execution from its published specification. This is novelty relative to the frozen basis, not novelty to mathematics; the constructor grammar is human-supplied and this limitation is reported."
+  },
+  "substrate": {
+    "domain": "unary maps on Z/257",
+    "train_points": 10,
+    "query_points": 5,
+    "constructor_grammar": ["affine", "power_k (k=2..6, y=x^k+a*x+b)", "mobius (y=(a*x+b)/(c*x+1))"],
+    "frozen_base": "20 affine primitives and their depth-2 compositions; no power or Mobius constructor",
+    "dev_families": {
+      "g0_g1": "affine",
+      "g2_g3": "quadratic (k=2)",
+      "g4_g5": "cubic (k=3)",
+      "g6_g7": "mixed affine/quadratic/cubic"
+    },
+    "heldout_families": {
+      "quartic": "k=4 (unseen parameter of the power constructor)",
+      "mobius": "unseen constructor family; never present in any development generation"
+    },
+    "random_permutation_control": "uniformly random permutations on Z/257, used only to measure false invention"
+  },
+  "design": {
+    "seeds": 24,
+    "seed_list": [9601, 9602, 9603, 9604, 9605, 9606, 9607, 9608, 9609, 9610, 9611, 9612, 9613, 9614, 9615, 9616, 9617, 9618, 9619, 9620, 9621, 9622, 9623, 9624],
+    "generations": 8,
+    "tasks_per_generation": 12,
+    "eval_budget_per_task": 4,
+    "diagnosis_cost": 1,
+    "budget_meaning": "4 candidate evaluations per task; a diagnosis-conditioned arm spends 1 on the signature and has 3 constructor attempts; a non-diagnosis arm spends all 4 on constructor attempts",
+    "paired_design": "same seed drives task draws, family order and candidate budget for every arm",
+    "arms": [
+      "FROZEN_G0",
+      "COMPUTE_MATCHED",
+      "DOUBLE_COMPUTE",
+      "RANDOM_INVENT",
+      "NO_DIAGNOSIS",
+      "HUMAN_DESIGNED",
+      "HUMAN_ORACLE",
+      "FULL_G1",
+      "FULL_G2",
+      "FULL_G3",
+      "NO_MEMORY",
+      "SHUFFLED_MEMORY"
+    ]
+  },
+  "recursion_levels": {
+    "G0": "FROZEN_G0: frozen original process; affine constructor only.",
+    "G1": "FULL_G1: first-order; GAP-OP synthesises operators and admits them, but the selection policy is frozen uniform.",
+    "G2": "FULL_G2: the mechanism that selects operators learns from failure memory across generations.",
+    "G3": "FULL_G3: the update rule of the selection mechanism is itself improved by counterfactual replay on a disjoint meta-dev split (unseen-bucket spread rule).",
+    "G4": "not attempted; no distinct fourth causal mechanism is preregistered. A G4 claim without one would be recursion theatre."
+  },
+  "hypotheses": {
+    "H1_capability": {"null": "FULL_G2 equals FROZEN_G0 on held-out quartic+mobius.", "alternative": "FULL_G2 > FROZEN_G0.", "sesoi": 0.05},
+    "H2_diagnosis_value": {"null": "FULL_G2 equals NO_DIAGNOSIS at equal budget.", "alternative": "FULL_G2 > NO_DIAGNOSIS.", "sesoi": 0.05},
+    "H3_vs_random_invention": {"null": "FULL_G2 equals RANDOM_INVENT.", "alternative": "FULL_G2 > RANDOM_INVENT.", "sesoi": 0.05},
+    "H4_vs_human_designed": {"null": "FULL_G2 is inferior to HUMAN_DESIGNED by more than the SESOI.", "alternative": "FULL_G2 is non-inferior to HUMAN_DESIGNED within the SESOI.", "sesoi": 0.05, "type": "non_inferiority"},
+    "H5_vs_compute": {"null": "FULL_G2 equals DOUBLE_COMPUTE.", "alternative": "FULL_G2 > DOUBLE_COMPUTE.", "sesoi": 0.05},
+    "H6_memory": {"null": "FULL_G2 equals SHUFFLED_MEMORY.", "alternative": "FULL_G2 > SHUFFLED_MEMORY.", "sesoi": 0.05},
+    "H7_transfer_unseen_k": {"null": "FULL_G2 equals FROZEN_G0 on held-out quartic.", "alternative": "FULL_G2 > FROZEN_G0 on quartic.", "sesoi": 0.05},
+    "H8_transfer_unseen_constructor": {"null": "FULL_G2 equals FROZEN_G0 on held-out mobius.", "alternative": "FULL_G2 > FROZEN_G0 on mobius.", "sesoi": 0.05},
+    "H9_second_order": {"null": "FULL_G3 equals FULL_G2 on held-out.", "alternative": "FULL_G3 > FULL_G2.", "sesoi": 0.05},
+    "H10_compounding": {"null": "late-minus-early for FULL_G2 is zero or negative.", "alternative": "late-minus-early is positive and exceeds the SESOI.", "sesoi": 0.05},
+    "H11_collective": {"null": "FULL_EXCHANGE equals the strongest single lineage.", "alternative": "FULL_EXCHANGE > strongest single lineage, pooled held-out.", "sesoi": 0.05},
+    "H12_false_invention": {"null": "the admission gate invents an operator for random permutations at rate >= 0.05.", "alternative": "false-invention rate < 0.05.", "gate": true},
+    "H13_first_order_vs_G0": {"null": "FULL_G1 equals FROZEN_G0 on held-out.", "alternative": "FULL_G1 > FROZEN_G0.", "sesoi": 0.05},
+    "H14_G2_improves_G1": {"null": "FULL_G2 equals FULL_G1 on held-out.", "alternative": "FULL_G2 > FULL_G1 (learning the selector improves the improvement process).", "sesoi": 0.05}
+  },
+  "analysis": {
+    "primary": "paired two-sided t test across 24 seeds; 95% t CI; Holm-Bonferroni over H1-H11",
+    "effect_unit": "proportion of held-out tasks solved (query accuracy), except H10 which is a within-arm late-minus-early paired difference",
+    "minimum_detectable_effect": "reported from observed paired SD at 80% power; must be < SESOI for a confirmatory claim",
+    "multiplicity": "Holm-Bonferroni, family = H1-H11",
+    "negative_controls": ["RANDOM_INVENT", "NO_DIAGNOSIS", "SHUFFLED_MEMORY", "DOUBLE_COMPUTE"],
+    "exclusion_rule": "no seed is excluded; if a run fails to complete, it is reported as a failed run and not replaced",
+    "stopping_rule": "exactly one frozen execution of the preregistered design; no arm added or removed after execution",
+    "compute_accounting": "every candidate constructor evaluation is counted; diagnosis operations are charged at 1 evaluation each; all arms receive the same per-task budget"
+  },
+  "collective_design": {
+    "lineages": 3,
+    "lineage_families": ["affine+quadratic", "cubic", "mobius+quartic"],
+    "exchange_rule": "a discovered operator enters shared memory only with sender provenance; the receiver must re-fit and pass its own held-out split before admission",
+    "controls": ["SINGLE_BEST", "NO_EXCHANGE", "RANDOM_EXCHANGE", "FULL_EXCHANGE"],
+    "common_test": "held-out tasks from all four families, never used in any lineage's development"
+  },
+  "limitations_declared_before_execution": [
+    "Constructed microcosm; Z/257 unary maps are not a general scientific domain.",
+    "The constructor grammar is human-supplied; the system discovers parameters and selection, not new mathematics.",
+    "No LLM or external model is used; zero API cost, one host.",
+    "No external reviewer and no independent reproduction are claimed. External reproduction count is 0.",
+    "The same team designs, runs and verifies the study; this is not independent evaluation.",
+    "Novelty is relative to the frozen basis, verified behaviourally, not a claim of mathematical priority."
+  ],
+  "reporting_rule": "Report every arm and every hypothesis, including nulls, negatives, underpowered tests and failed runs. A flat or negative generation curve is a result. Do not optimise the report around favourable outcomes."
+}

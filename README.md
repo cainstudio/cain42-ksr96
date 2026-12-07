@@ -1,0 +1,95 @@
+# CAIN-43 / KSR-96 — GAP-OP
+
+**Diagnosis-conditioned primitive synthesis, governed inheritance, and a preregistered test of second-order compounding.**
+
+> **Status:** AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED
+> **External review:** NOT OBTAINED · **Independent reproductions:** 0
+> **OMEGA seal:** none claimed. The evidence bundle carries a local Ed25519
+> publication-integrity signature only.
+
+## The question
+
+Can a discovery engine diagnose a capability gap it was not told about,
+synthesise an operator outside its frozen closure, prove an advantage at equal
+evaluation budget, inherit it into another lineage, and then improve the
+mechanism that selects operators — without the gain being explained by extra
+compute, memory, or random search?
+
+## The ladder (24 seeds, 8 generations, 12 arms, Z/257)
+
+| Level | Mechanism | Held-out |
+|---|---|---:|
+| G0 | frozen affine process | 0.20 |
+| G1 | first-order operator synthesis | 0.40 |
+| G2 | selector learns from failure memory | 0.80 |
+| G3 | update rule of the selector improves | 1.00 |
+
+## Five findings
+
+1. **First-order synthesis works, narrowly.** G2 beats frozen and double compute
+   by +0.60, but is **inferior to a hand-written human rule by −0.20**.
+2. **Diagnosis alone is a cost.** G1 (diagnosis, no learning) 0.40 vs
+   no-diagnosis 0.60. Introspection must be trained.
+3. **Transfer stops at the signature bucket.** G2 transfers to an unseen degree
+   (1.00) but transfers nothing to an unseen Möbius constructor (0.00). This is
+   the central null.
+4. **A one-bit meta-rule repairs that null.** G3 installs an unseen-bucket spread
+   rule after a paired counterfactual test on a disjoint split: 0.80 → 1.00.
+   This is a narrow second-order gain, not Level E.
+5. **Compounding is bounded.** The curve reaches 1.00 at generation 4 and
+   saturates.
+
+## Novelty and safety
+
+- 48/48 candidate operators are behaviourally outside the frozen affine closure.
+- 0/480 false inventions on random permutations.
+- Every operator is published as an executable specification and re-executed by
+  the offline verifier.
+
+## Verify
+
+```bash
+python3 -I evidence/verify_ksr96_offline.py evidence
+python3 -I evidence/verify_ksr96_offline.py --tamper evidence
+```
+
+Expected: **382 checks, 0 failures, PASS**; **3/3** tamper mutations rejected.
+The verifier imports no engine code. It recomputes every mean, paired
+difference, CI, p-value, Holm adjustment and decision from the raw records, and
+re-executes every invented operator from its published specification.
+
+## Reproduce
+
+```bash
+python3 experiments/ksr96/ksr96.py
+```
+
+Requires Python 3.10+ and the vendored dependency-free `stats.py`. Expected
+wall time ~30 s on one CPU. The numerical payload is deterministic; only the
+timestamp and wall-clock field change.
+
+## What this is not
+
+Not AGI. Not general RSI. Not Level E. Not independent reproduction. Not an
+OMEGA-sealed result. A constructed, preregistered, offline-verifiable
+demonstration of a four-rung discovery ladder and its exact failure boundary.
+
+## Contents
+
+| Path | Artifact |
+|---|---|
+| `REPORT.md` | full technical report |
+| `PAPER.md` | paper-style write-up |
+| `NEGATIVE_RESULTS.md` | nulls, negatives, failed controls |
+| `LIMITATIONS.md` | explicit limits |
+| `REPRODUCE.md` | reviewer instructions |
+| `evidence/` | sealed-integrity bundle, verifier, manifest, Merkle root, raw records |
+| `experiments/ksr96/` | preregistration, engine, results, inventions, verifier |
+
+**Merkle root:** `d5d42012ca8c474fc32b5fdaada2e32c76c695fd2accc7f2f0f8fa79a99b5fab`
+
+## Citation
+
+Noriega, V. & Co-Founders (2026). *KSR-96: GAP-OP — diagnosis-conditioned
+primitive synthesis, governed inheritance, and a preregistered test of
+second-order compounding.* FIRME AI CORPORATION. CAIN-43 VISION.

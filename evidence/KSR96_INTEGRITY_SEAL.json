@@ -1,0 +1,14 @@
+{
+ "schema": "cain43.ksr96.integrity_seal.v1",
+ "seal_type": "local-integrity",
+ "omega_seal": null,
+ "authorized_omega_seal": false,
+ "merkle_root": "d5d42012ca8c474fc32b5fdaada2e32c76c695fd2accc7f2f0f8fa79a99b5fab",
+ "index_sha256": "00de62fe2cff39a8142867083fcb1a9cac67a7cb881a99edd8b732b7c7f683d2",
+ "signed": true,
+ "signature_file": "SIGNATURES.json",
+ "key_id": "cain42/evidence/2026-12",
+ "verdict": "INTEGRITY_ONLY",
+ "note": "This is not an OMEGA seal. It records publication integrity at sealing time and nothing about scientific truth.",
+ "created_at": "2026-12-07T23:31:06Z"
+}

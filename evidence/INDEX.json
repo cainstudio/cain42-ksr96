@@ -1,0 +1,32 @@
+{
+ "schema": "cain43.ksr96.index.v1",
+ "campaign_id": "KSR-96",
+ "project": "CAIN-43 VISION",
+ "title": "GAP-OP: diagnosis-conditioned primitive synthesis, governed inheritance, and a preregistered test of second-order compounding",
+ "created_at": "2026-12-07T23:30:55Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "external_reproduction": 0,
+ "omega_seal": null,
+ "omega_seal_note": "No OMEGA seal was requested or allocated. This bundle carries a local Ed25519 publication-integrity signature only.",
+ "files": [
+  "KSR96_COST_LEDGER.json",
+  "KSR96_INVENTIONS.json",
+  "KSR96_LIMITATIONS.md",
+  "KSR96_NEGATIVE_RESULTS.md",
+  "KSR96_ONE_PAGE.md",
+  "KSR96_PREREGISTRATION.json",
+  "KSR96_REPORT.md",
+  "KSR96_RESULTS.json",
+  "REPRODUCE.md",
+  "prereg_sha256.txt",
+  "verify_ksr96_offline.py"
+ ],
+ "entry_points": {
+  "report": "KSR96_REPORT.md",
+  "results": "KSR96_RESULTS.json",
+  "inventions": "KSR96_INVENTIONS.json",
+  "verifier": "verify_ksr96_offline.py",
+  "reproduce": "REPRODUCE.md"
+ },
+ "meaning": "Record integrity and arithmetic are verifiable. Scientific truth and independent reproduction are not established."
+}
