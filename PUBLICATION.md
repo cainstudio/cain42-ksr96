@@ -11,7 +11,7 @@
 | GitHub Discussion #1 | https://github.com/cainstudio/cain42-ksr96/discussions/1 | **PUBLISHED** |
 | Hugging Face dataset | https://huggingface.co/datasets/vicentenoriega/cain43-ksr96 | **PUBLISHED** |
 | Hugging Face Space mirror | https://huggingface.co/spaces/vicentenoriega/CAIN-42 | **PUBLISHED** (paper, catalog, feed, snapshots, bundle) |
-| Canonical evidence bundle | https://clawx.click/evidence/ksr96-gapop-diagnosis-conditioned-primitive-synthesis-2026-12-07/ | **PREPARED LOCALLY** |
+| Canonical evidence bundle | https://clawx.click/evidence/ksr96-gapop-diagnosis-conditioned-primitive-synthesis-2026-12-07/ | **LIVE (HTTP 200)** |
 
 ## Local site trees prepared
 
@@ -21,8 +21,7 @@
 - `clawx-site/evidence/ksr96-…/` (the full bundle)
 - Feed and catalog updates in all three trees and the Hugging Face mirror
 
-These are **prepared files**, not a claim of live deployment. The production
-sites must be deployed by their normal pipeline before the local HTML is live.
+The three production sites are served directly from these trees on this host. The new pages, bundle, feed and paper card were checked live: HTTP 200.
 
 ## Not claimed
 
