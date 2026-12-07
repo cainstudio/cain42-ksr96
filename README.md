@@ -1,3 +1,33 @@
+---
+license: other
+pretty_name: CAIN-43 KSR-96 GAP-OP
+tags:
+  - recursive-self-improvement
+  - program-synthesis
+  - reproducibility
+  - cain-42
+---
+
+# CAIN-43 / KSR-96 — GAP-OP
+
+**Status: AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · EXTERNAL REPRODUCTIONS: 0.**
+No OMEGA seal is claimed. The evidence bundle carries a local Ed25519 integrity
+signature only.
+
+Diagnosis-conditioned primitive synthesis, governed inheritance, and a
+preregistered test of second-order compounding on a constructed Z/257 microcosm.
+
+- Ladder: G0 0.20 → G1 0.40 → G2 0.80 → G3 1.00.
+- 48/48 candidate operators behaviourally outside the frozen affine closure.
+- 0/480 false inventions on random permutations.
+- Offline verifier: 382 checks, 0 failures; tamper 3/3 rejected.
+- Central null: no transfer to an unseen constructor at G2; a one-bit meta-rule
+  repairs it at G3. Compounding is bounded.
+
+Verify: `python3 -I evidence/verify_ksr96_offline.py evidence`.
+
+This is not AGI, not general RSI, not Level E, and not independently reproduced.
+
 # CAIN-43 / KSR-96 — GAP-OP
 
 **Diagnosis-conditioned primitive synthesis, governed inheritance, and a preregistered test of second-order compounding.**
@@ -87,6 +117,14 @@ demonstration of a four-rung discovery ladder and its exact failure boundary.
 | `experiments/ksr96/` | preregistration, engine, results, inventions, verifier |
 
 **Merkle root:** `d5d42012ca8c474fc32b5fdaada2e32c76c695fd2accc7f2f0f8fa79a99b5fab`
+
+## Public surfaces
+
+- GitHub: https://github.com/cainstudio/cain42-ksr96
+- Discussion: https://github.com/cainstudio/cain42-ksr96/discussions/1
+- Hugging Face dataset: https://huggingface.co/datasets/vicentenoriega/cain43-ksr96
+- Hugging Face Space mirror: https://huggingface.co/spaces/vicentenoriega/CAIN-42
+- Publication record: `PUBLICATION.md`
 
 ## Citation
 
