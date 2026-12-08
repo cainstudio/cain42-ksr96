@@ -10,6 +10,23 @@ tags:
 
 # CAIN-43 / KSR-96 — GAP-OP
 
+## Verified external review
+
+**External Reviewer Attestations Verified: 1** — Amanda (`1amanda-ctrl`), Ed25519 public key
+`yzmWfO1apIrOSmr3wGD/Xr7OGYw/6TtCX0ysUmUu3lQ=`, signature `eJtdev9VxF3skSe5BL1hJyi5TXIVWAX3jj8t3DJTVuMZaab1QvHtqoX3Wy7OzxWlvMy+2k2alrTlXbW2KiEmAw==`, reviewed `2026-12-07T18:21:15Z`, result **PASS**.
+[Ledger](https://github.com/cainstudio/cain-42-external-review-ledger) · [Reviewer repository](https://github.com/1amanda-ctrl/cain-42-3rd-party-independent-auditor-reviewer-assessment-analysis-) · [Signed document](https://github.com/cainstudio/cain-42-external-review-ledger/blob/main/ATTESTATION_1AMANDA_2026-12-07.json).
+
+**Independent Offline Artifact & Statistical Replications: 1** — `cain-42-algorithmic-rsi-evidence`
+(`3/3` packaging, `34/34` standalone offline bundle verifiers, `10/12` tamper rejection) and
+`cain42-ksr81r-engine-replay` (`10/10` offline seal & statistical checks across seeds `1000–1007`,
+`15/16` deterministic arms bit-identical): **47 deterministic checks**, plus the tamper test.
+
+**Withheld-Source Live Engine Re-Executions: 0** — `cain.ksr81r.engine` remains withheld; live
+source re-execution, external review of this KSR-96 campaign, and broad real-world benchmark
+generalisation remain open.
+
+**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED**
+
 **Status: AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · EXTERNAL REPRODUCTIONS: 0.**
 No OMEGA seal is claimed. The evidence bundle carries a local Ed25519 integrity
 signature only.
