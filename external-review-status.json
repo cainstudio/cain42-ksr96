@@ -1,0 +1,40 @@
+{
+ "schema": "cain42.external_review.public_status.v1",
+ "generated_at": "2026-12-08T00:51:31Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "external_reviewer_attestations_verified": 1,
+ "independent_offline_artifact_statistical_replications": 1,
+ "withheld_source_live_engine_reexecutions": 0,
+ "standing_scientific_status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "reviewer": {
+  "name": "Amanda",
+  "affiliation": "Independent Reviewer (1amanda-ctrl)",
+  "public_key_ed25519": "yzmWfO1apIrOSmr3wGD/Xr7OGYw/6TtCX0ysUmUu3lQ="
+ },
+ "reviewed_at": "2026-12-07T18:21:15Z",
+ "result": "PASS",
+ "signature": "eJtdev9VxF3skSe5BL1hJyi5TXIVWAX3jj8t3DJTVuMZaab1QvHtqoX3Wy7OzxWlvMy+2k2alrTlXbW2KiEmAw==",
+ "ledger": "https://github.com/cainstudio/cain-42-external-review-ledger",
+ "reviewer_repository": "https://github.com/1amanda-ctrl/cain-42-3rd-party-independent-auditor-reviewer-assessment-analysis-",
+ "signed_document": "https://github.com/cainstudio/cain-42-external-review-ledger/blob/main/ATTESTATION_1AMANDA_2026-12-07.json",
+ "verified_scope": [
+  "cainstudio/cain-42-algorithmic-rsi-evidence (3/3 packaging & license unit tests; 34/34 standalone offline bundle verifiers; 10/12 negative 1-byte tamper-rejection test)",
+  "cainstudio/cain42-ksr81r-engine-replay (10/10 offline seal & statistical checks; seeds 1000-1007; 15/16 deterministic arms bit-identical)"
+ ],
+ "verified_checks": {
+  "deterministic_verification_and_statistical_recomputation_checks": 47,
+  "packaging_unit_tests": "3/3",
+  "standalone_offline_bundle_verifiers": "34/34",
+  "active_1_byte_tamper_rejection": "10/12",
+  "ksr84r_offline_seal_and_statistical_checks": "10/10",
+  "ksr84r_seeds": "1000-1007",
+  "ksr84r_deterministic_arms_bit_identical": "15/16",
+  "environment": "Termux aarch64, Python 3.14, cryptography 51.0.0, numpy 2.5.5"
+ },
+ "scope_note": "Covers the two named offline artifact repositories only. It does not cover KSR-96 or KSR-100, does not re-execute the withheld engine cain.ksr81r.engine, and is not a broad real-world benchmark result.",
+ "verification_commands": [
+  "git clone https://github.com/cainstudio/cain-42-external-review-ledger",
+  "python3 verify_attestation.py ATTESTATION_1AMANDA_2026-12-07.json",
+  "python3 verify_ledger.py"
+ ]
+}
