@@ -33,9 +33,25 @@ This is not AGI, not general RSI, not Level E, and not independently reproduced.
 **Diagnosis-conditioned primitive synthesis, governed inheritance, and a preregistered test of second-order compounding.**
 
 > **Status:** AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED
-> **External review:** NOT OBTAINED · **Independent reproductions:** 0
+
+> **External Reviewer Attestations Verified: 1** — Amanda (`1amanda-ctrl`), Ed25519 public key
+> `yzmWfO1apIrOSmr3wGD/Xr7OGYw/6TtCX0ysUmUu3lQ=`, `cain42.external-review.v1` signature verified in
+> `cainstudio/cain-42-external-review-ledger`.
+>
+> **Independent Offline Artifact & Statistical Replications: 1** — full deterministic recomputation of
+> SHA-256 manifests, Merkle roots, bundle Ed25519 signatures, active tamper rejection and raw experimental
+> statistics across `cain-42-algorithmic-rsi-evidence` (`3/3`, `34/34`, `10/12` tamper) and
+> `cain42-ksr81r-engine-replay` (`10/10` across seeds `1000–1007`, `15/16` deterministic arms
+> bit-identical): **47 deterministic checks**, plus the tamper test.
+>
+> **Withheld-Source Live Engine Re-Executions: 0** — `cain.ksr81r.engine` remains withheld; live source
+> re-execution, external review of this KSR-96 campaign, and broad real-world benchmark generalisation remain open.
+>
+> **Standing:** `AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED`.
+
 > **OMEGA seal:** none claimed. The evidence bundle carries a local Ed25519
-> publication-integrity signature only.
+> publication-integrity signature only. This campaign is **not** covered by the
+> external attestation, which is scoped to the two offline repositories named above.
 
 ## The question
 
