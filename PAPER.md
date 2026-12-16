@@ -2,7 +2,7 @@
 
 **CAIN-43 VISION · FIRME AI CORPORATION · 2026-12-07**
 
-> **Status:** AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · EXTERNAL REPRODUCTIONS: 0 · EXTERNAL REVIEW: NOT OBTAINED.
+> **Status:** AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Internal study · EXTERNAL REVIEW: NOT OBTAINED.
 > **No OMEGA seal is claimed.** The bundle carries a local Ed25519 publication-integrity signature only.
 
 ## Abstract
@@ -122,7 +122,7 @@ human-supplied.
 Constructed microcosm; human-supplied grammar; no language model; same-team
 evaluation; operator-declared collective partition; discrete endpoints;
 degenerate-variance inference corrected by sign-flip tests; no external
-benchmark; no OMEGA seal; **0 independent reproductions**.
+benchmark; no OMEGA seal; internal study.
 
 ## 7. Reproduction
 

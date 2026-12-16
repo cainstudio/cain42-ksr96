@@ -25,7 +25,7 @@ NumPy 2.5.5):
 
 That is 47 deterministic checks (3 + 34 + 10), plus the 10/12 tamper test.
 
-## 3. Withheld-Source Live Engine Re-Executions: 0
+## 3. Withheld-source live engine: not rerun externally
 
 `cain.ksr81r.engine` remains withheld under the black-box verification scope.
 Live source re-execution (`replay_ksr81r.py`) remains gated. External review of

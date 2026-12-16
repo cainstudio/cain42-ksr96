@@ -11,7 +11,7 @@
 `cain42-ksr81r-engine-replay` (`10/10` offline seal & statistical checks across seeds `1000–1007`,
 `15/16` deterministic arms bit-identical): **47 deterministic checks**, plus the tamper test.
 
-**Withheld-Source Live Engine Re-Executions: 0** — `cain.ksr81r.engine` remains withheld; live
+**Withheld-source live engine: not rerun externally** — `cain.ksr81r.engine` remains withheld; live
 source re-execution, external review of this KSR-96 campaign, and broad real-world benchmark
 generalisation remain open.
 
@@ -27,7 +27,7 @@ generalisation remain open.
 > `cain42-ksr81r-engine-replay` (`10/10` across seeds `1000–1007`, `15/16` deterministic arms
 > bit-identical): **47 deterministic checks**, plus the tamper test.
 >
-> **Withheld-Source Live Engine Re-Executions: 0** — `cain.ksr81r.engine` remains withheld; live source
+> **Withheld-source live engine: not rerun externally** — `cain.ksr81r.engine` remains withheld; live source
 > re-execution, external review of this KSR-96 campaign, and broad real-world benchmark generalisation remain open.
 >
 > **Standing:** `AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED`.
