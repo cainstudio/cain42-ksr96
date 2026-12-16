@@ -21,7 +21,7 @@ tags:
 `cain42-ksr81r-engine-replay` (`10/10` offline seal & statistical checks across seeds `1000–1007`,
 `15/16` deterministic arms bit-identical): **47 deterministic checks**, plus the tamper test.
 
-**Withheld-Source Live Engine Re-Executions: 0** — `cain.ksr81r.engine` remains withheld; live
+**Withheld-source live engine: not rerun externally** — `cain.ksr81r.engine` remains withheld; live
 source re-execution, external review of this KSR-96 campaign, and broad real-world benchmark
 generalisation remain open.
 
@@ -61,7 +61,7 @@ This is not AGI, not general RSI, not Level E, and not independently reproduced.
 > `cain42-ksr81r-engine-replay` (`10/10` across seeds `1000–1007`, `15/16` deterministic arms
 > bit-identical): **47 deterministic checks**, plus the tamper test.
 >
-> **Withheld-Source Live Engine Re-Executions: 0** — `cain.ksr81r.engine` remains withheld; live source
+> **Withheld-source live engine: not rerun externally** — `cain.ksr81r.engine` remains withheld; live source
 > re-execution, external review of this KSR-96 campaign, and broad real-world benchmark generalisation remain open.
 >
 > **Standing:** `AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED`.
@@ -167,7 +167,7 @@ second-order compounding.* FIRME AI CORPORATION. CAIN-43 VISION.
 
 ## External audit scope (2026-12-08)
 
-Signed external audit: **100 public cainstudio repositories**, **165 standalone offline verifiers PASSED**, 3 private-source scripts gated. Ed25519 signature verified in `cainstudio/cain-42-external-review-ledger`. **Reviewer independence: NOT ESTABLISHED** per the ledger's `REVIEW_STATUS.json`; external verification of this repository: open. This campaign is not in the signed scope list. Withheld-source live engine re-executions: **0**.
+Signed external audit: **100 public cainstudio repositories**, **165 standalone offline verifiers PASSED**, 3 private-source scripts gated. Ed25519 signature verified in `cainstudio/cain-42-external-review-ledger`. **Reviewer independence: NOT ESTABLISHED** per the ledger's `REVIEW_STATUS.json`; external verification of this repository: open. This campaign is not in the signed scope list. The private source engine was not part of that audit.
 
 AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED
 
