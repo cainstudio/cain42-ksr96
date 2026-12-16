@@ -27,7 +27,7 @@ generalisation remain open.
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED**
 
-**Status: AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · EXTERNAL REPRODUCTIONS: 0.**
+**Status: AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · External verification of this repository: open.**
 No OMEGA seal is claimed. The evidence bundle carries a local Ed25519 integrity
 signature only.
 
@@ -167,6 +167,9 @@ second-order compounding.* FIRME AI CORPORATION. CAIN-43 VISION.
 
 ## External audit scope (2026-12-08)
 
-Signed external audit: **100 public cainstudio repositories**, **165 standalone offline verifiers PASSED**, 3 private-source scripts gated. Ed25519 signature verified in `cainstudio/cain-42-external-review-ledger`. **Reviewer independence: NOT ESTABLISHED** per the ledger's `REVIEW_STATUS.json`; verified independent replications remain **0**. This campaign is not in the signed scope list. Withheld-source live engine re-executions: **0**.
+Signed external audit: **100 public cainstudio repositories**, **165 standalone offline verifiers PASSED**, 3 private-source scripts gated. Ed25519 signature verified in `cainstudio/cain-42-external-review-ledger`. **Reviewer independence: NOT ESTABLISHED** per the ledger's `REVIEW_STATUS.json`; external verification of this repository: open. This campaign is not in the signed scope list. Withheld-source live engine re-executions: **0**.
 
 AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED
+
+## External verification of CAIN-42
+[Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) signed a paid offline review of 100 public repositories (165 checks, 8 December 2026). [Darla Brown](https://zenodo.org/records/25246277) signed a reproduction of the frozen KSR-81R engine (15 December 2026; raw output not public yet). Neither covered this repository.
